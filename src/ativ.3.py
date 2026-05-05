@@ -81,7 +81,7 @@ def main(page: flet.Page):
                 controls=[
                     flet.AppBar(
                         title="Cadastar filme",
-                        bgcolor=Colors.DEEP_PURPLE_500,
+                        bgcolor=Colors.DEEP_PURPLE_50,
                     ),
                     input_nome,
                     input_sala,
