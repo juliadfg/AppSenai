@@ -18,7 +18,7 @@ class Cinema:
 def main(page: flet.Page):
     # Configurações
     page.title = "Primeira APP"
-    page.theme_mode = ThemeMode.DARK  # ou ThemeMode. Light
+    page.theme_mode = ThemeMode.DARK  # ou ThemeMode.Light
     page.window.width = 400
     page.window.height = 700
 
